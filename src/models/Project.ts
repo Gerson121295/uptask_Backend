@@ -5,7 +5,6 @@ import { ITask } from "./Task";
 //Relacion - 1 Proyecto puede tener Muchas tareas, pero 1 tarea solo puede estar en 1 proyecto
 // Relacion: Proyecto 1:N Tareas    -> Tarea 1:1 Proyecto
 
-
 //Type/Interface del modelo: Define la forma (estructura) de los datos del proyecto.
 //Document Hereda todo su tipado y permite definir la forma del type
 //export type ProjectType = Document & { //Tipado usando Type- Se agrega Type
@@ -59,12 +58,10 @@ const ProjectSchema : Schema = new Schema({
 const Project = mongoose.model<IProject>('Project', ProjectSchema); //F-Aplicar typado con Interface
 export default Project;
 
-
-
 // Formato del Documento Proyect almacenado en mongo DB
 /*
 {
-  _id: ObjectId('69c7fd16d8512ff0d4e7bc59')     //"_id": "69c7fd16d8512ff0d4e7bc59",
+  _id: ObjectId('69c7fd16d8512ff0d4e7bc59')     //"_id": "69c7fd16d8512ff0d4e7bc59", //Forma en que se muestra el id del documento en mongoDB
   projectName: "Point of sale",
   clientName: "Codigo con Juan",
   description: "Proyecto Point of sale 01 con Next y Mern",
